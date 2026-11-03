@@ -1,10 +1,10 @@
-CSS Layout Field Notes
+# CSS Layout Field Notes
 
 A responsive technical documentation page that explains beginner-friendly CSS layout concepts, including the box model, Flexbox, CSS Grid, responsive design, and positioning.
 
 The project is designed as a personal reference guide for the CSS tools I use while building web projects.
 
-Features
+## Features
 
 Sticky sidebar navigation on desktop
 
@@ -22,13 +22,13 @@ Scrollable code blocks for small screens
 
 Reduced-motion support for accessibility
 
-Built With
+## Built With
 
 HTML5
 
 CSS3
 
-What I Practiced
+## What I Practiced
 
 Creating documentation layouts with CSS Grid
 
@@ -46,12 +46,20 @@ Semantic documentation elements
 
 Mobile-responsive layout design
 
-Project Reference
+## Project Reference
 
 This project is an original redesign inspired by the freeCodeCamp Responsive Web Design Technical Documentation Page assignment.
 
-Author
+## Author
 
 Christine Joy Espiritu
 
 GitHub: @tinapaaay
+
+## Development guide
+
+See [Development and maintenance](docs/DEVELOPMENT.md) for setup, source files, implementation limits, editing instructions, verification, and deployment.
+
+## Run locally
+
+From the repository root, run `python3 -m http.server 5500`, then open [localhost:5500](http://localhost:5500). Python 3 is only a development-server option; VS Code Live Server also works. Stop the server with Ctrl+C. No package installation or build is required to serve this checkout.
