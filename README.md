@@ -2,6 +2,8 @@
 
 A responsive technical documentation page that explains beginner-friendly CSS layout concepts, including the box model, Flexbox, CSS Grid, responsive design, and positioning.
 
+**Live site:** [https://tinapaaay.github.io/Technical-Documentation/](https://tinapaaay.github.io/Technical-Documentation/)
+
 The project is designed as a personal reference guide for the CSS tools I use while building web projects.
 
 ## Features
